@@ -29,6 +29,7 @@ def re(velocidade: number):
             """)
 
 def on_received_string(receivedString):
+    serial.write_line(receivedString)
     if receivedString == "F1":
         frente(1)
     if receivedString == "F0":
