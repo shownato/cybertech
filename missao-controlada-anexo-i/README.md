@@ -26,6 +26,8 @@ Os três programas passaram na compilação com MakeCode para micro:bit 9.1.2 e 
 
 ## Teste com o receptor do Anexo III
 
+O [receptor de LEDs da equipe](receptor-leds.py) está em Python do MakeCode. Ele recebe os comandos no grupo 1 e mostra movimentos e respostas de A a E no micro:bit. Para controlar a pista virtual via USB, use o programa indicado na própria pista.
+
 O [simulador da organização](https://makecode.microbit.org/_di7HECTcVXhq) recebe texto no grupo 1 e mostra o comando nos LEDs. Os três transmissores foram conferidos com o código desse receptor em um teste de software. As 12 mensagens distintas acionaram os sete padrões de movimento ou parada e as cinco letras esperadas.
 
 Com as três placas da equipe, use temporariamente a placa 3 como receptora para testar movimento e giro. Depois, use a placa 1 como receptora e grave Respostas na placa 3 para testar as cinco letras. Ao terminar, restaure Movimento na placa 1. Confira frente e ré nas duas velocidades, os dois sentidos de giro e a parada com A+B. Na prova, as três placas da equipe funcionam como transmissoras e a organização fornece o robô receptor.
