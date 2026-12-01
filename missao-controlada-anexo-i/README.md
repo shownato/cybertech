@@ -6,29 +6,22 @@ A [pista Missão Conexão](pista-de-treino/index.html) tem três modos de arena.
 
 Para usar os controles físicos, abra as instruções do receptor dentro da página. O programa da pista recebe os comandos por rádio e os encaminha ao computador por USB. Use uma das três placas como receptora temporária e teste os transmissores em etapas. O receptor de LEDs da equipe também pode ser usado para conectar à pista.
 
-Crie três projetos no MakeCode. Na aba JavaScript, cole um arquivo por projeto e grave cada projeto em seu próprio micro:bit. Identifique as placas como Movimento, Giro e Respostas.
+Crie um projeto Python no MakeCode por placa. Todos usam o grupo 17.
 
-| Placa da equipe | Programa para a prova |
-|---|---|
-| Micro:bit 1 | [Movimento](01-movimento.ts) |
-| Micro:bit 2 | [Giro](02-giro.ts) |
-| Micro:bit 3 | [Respostas](03-respostas.ts) |
+| Placa | Programa | Comandos |
+|---|---|---|
+| 1 | [Movimento](01-movimento.py) | A avança e B dá ré. Segure por 600 ms para acelerar. Soltar ou apertar A+B envia parada. |
+| 2 | [Giro](02-giro.py) | A gira à esquerda e B gira à direita. Soltar ou apertar A+B envia parada. |
+| 3 | [Respostas](03-respostas.py) | A e B enviam as letras correspondentes. Inclinar envia C, sacudir envia D e tocar o logo envia E. |
+| 4 | [Receptor USB e LEDs](receptor-leds.py) | Encaminha os comandos do rádio para a pista pelo cabo USB e mostra os comandos nos LEDs. |
 
-| Programa | Botões e comandos |
-|---|---|
-| [01 · Movimento](01-movimento.ts) | A envia frente lenta (F0), B envia frente rápida (F1). Com Roll abaixo de −35°, A envia ré lenta (R0) e B envia ré rápida (R1). A+B envia parada (P0). |
-| [02 · Giro](02-giro.ts) | A envia esquerda (E0), B envia direita (D0) e A+B envia parada (P0). |
-| [03 · Respostas](03-respostas.ts) | A muda a letra exibida. B envia a escolha (AA, BB, CC, DD ou EE). |
-
-Use o grupo de rádio 17 para treino. Na prova, troque o número em `radio.setGroup(17)` nos três programas pelo grupo informado pela organização. O robô oficial recebe os comandos.
-
-Os três programas passaram na compilação com MakeCode para micro:bit 9.1.2 e na conferência das mensagens com entradas simuladas. A recepção por rádio ainda precisa ser testada com o robô oficial.
+Com três placas, use uma como receptora e teste os transmissores em etapas. Para a prova, use o grupo indicado pela organização.
 
 ## Teste com o receptor do Anexo III
 
 O [receptor de LEDs da equipe](receptor-leds.py) está em Python do MakeCode. Ele recebe os comandos no grupo 17, mostra movimentos e respostas de A a E no micro:bit e encaminha os comandos pela USB à pista virtual.
 
-O [simulador da organização](https://makecode.microbit.org/_di7HECTcVXhq) recebe texto no grupo 1 e mostra o comando nos LEDs. Para testar com o simulador da organização, configure os transmissores no grupo 1. Os três transmissores foram conferidos com o código desse receptor em um teste de software. As 12 mensagens distintas acionaram os sete padrões de movimento ou parada e as cinco letras esperadas.
+O [simulador da organização](https://makecode.microbit.org/_di7HECTcVXhq) recebe texto no grupo 1 e mostra o comando nos LEDs. Para testar com o simulador da organização, configure os transmissores no grupo 1. O receptor usa sete mensagens de movimento ou parada e cinco mensagens de resposta.
 
 Com as três placas da equipe, use temporariamente a placa 3 como receptora para testar movimento e giro. Depois, use a placa 1 como receptora e grave Respostas na placa 3 para testar as cinco letras. Ao terminar, restaure Movimento na placa 1. Confira frente e ré nas duas velocidades, os dois sentidos de giro e a parada com A+B. Na prova, as três placas da equipe funcionam como transmissoras e a organização fornece o robô receptor.
 
