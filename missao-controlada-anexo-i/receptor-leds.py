@@ -1,4 +1,4 @@
-radio.set_group(1)
+radio.set_group(17)
 
 def gira_anti_horario():
     basic.show_leds("""
@@ -89,5 +89,4 @@ def gira_horario():
         . . . # .
         . . # . .
         """)
-radio.set_group(1)
 parar()

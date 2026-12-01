@@ -20,15 +20,15 @@ Crie três projetos no MakeCode. Na aba JavaScript, cole um arquivo por projeto 
 | [02 · Giro](02-giro.ts) | A envia esquerda (E0), B envia direita (D0) e A+B envia parada (P0). |
 | [03 · Respostas](03-respostas.ts) | A muda a letra exibida. B envia a escolha (AA, BB, CC, DD ou EE). |
 
-Use o grupo de rádio 1 para treino. Na prova, troque o número em `radio.setGroup(1)` nos três programas pelo grupo informado pela organização. O robô oficial recebe os comandos.
+Use o grupo de rádio 17 para treino. Na prova, troque o número em `radio.setGroup(17)` nos três programas pelo grupo informado pela organização. O robô oficial recebe os comandos.
 
 Os três programas passaram na compilação com MakeCode para micro:bit 9.1.2 e na conferência das mensagens com entradas simuladas. A recepção por rádio ainda precisa ser testada com o robô oficial.
 
 ## Teste com o receptor do Anexo III
 
-O [receptor de LEDs da equipe](receptor-leds.py) está em Python do MakeCode. Ele recebe os comandos no grupo 1 e mostra movimentos e respostas de A a E no micro:bit. Para controlar a pista virtual via USB, use o programa indicado na própria pista.
+O [receptor de LEDs da equipe](receptor-leds.py) está em Python do MakeCode. Ele recebe os comandos no grupo 17, mostra movimentos e respostas de A a E no micro:bit e encaminha os comandos pela USB à pista virtual.
 
-O [simulador da organização](https://makecode.microbit.org/_di7HECTcVXhq) recebe texto no grupo 1 e mostra o comando nos LEDs. Os três transmissores foram conferidos com o código desse receptor em um teste de software. As 12 mensagens distintas acionaram os sete padrões de movimento ou parada e as cinco letras esperadas.
+O [simulador da organização](https://makecode.microbit.org/_di7HECTcVXhq) recebe texto no grupo 1 e mostra o comando nos LEDs. Para testar com o simulador da organização, configure os transmissores no grupo 1. Os três transmissores foram conferidos com o código desse receptor em um teste de software. As 12 mensagens distintas acionaram os sete padrões de movimento ou parada e as cinco letras esperadas.
 
 Com as três placas da equipe, use temporariamente a placa 3 como receptora para testar movimento e giro. Depois, use a placa 1 como receptora e grave Respostas na placa 3 para testar as cinco letras. Ao terminar, restaure Movimento na placa 1. Confira frente e ré nas duas velocidades, os dois sentidos de giro e a parada com A+B. Na prova, as três placas da equipe funcionam como transmissoras e a organização fornece o robô receptor.
 

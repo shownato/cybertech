@@ -1,4 +1,4 @@
-radio.setGroup(1)
+radio.setGroup(17)
 input.onButtonPressed(Button.A, function () {
     if (input.rotation(Rotation.Roll) < -35) { radio.sendString("R0") }
     else { radio.sendString("F0") }

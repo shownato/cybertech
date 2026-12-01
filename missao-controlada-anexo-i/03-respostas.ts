@@ -1,4 +1,4 @@
-radio.setGroup(1)
+radio.setGroup(17)
 let letras = ["A", "B", "C", "D", "E"]
 let comandos = ["AA", "BB", "CC", "DD", "EE"]
 let escolha = 0
